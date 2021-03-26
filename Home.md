@@ -10,3 +10,5 @@ _ LISOD's TASK: https://docs.google.com/spreadsheets/d/1Flh5BDOiymdyGxMyONyxklSC
 _ TASK LIST (for dev): https://docs.google.com/spreadsheets/d/1rdYej5TRDI44f3LxFxdoY46eM2EFU7uou91Rmz-LR7w/edit#gid=0
 
 _ Q&A: https://docs.google.com/spreadsheets/d/1CMhAcppbS4lXyp1JV43oaGjSU7JcgTq7cy0UxLeBdgM/edit#gid=0
+
+_ BUG report: https://docs.google.com/spreadsheets/d/1hnFr3xdwm1LK8Lvg4t1kQzbzzLiDBfId/edit#gid=1549327850
