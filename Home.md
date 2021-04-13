@@ -1,5 +1,5 @@
 Welcome to the AMI_IDA wiki!
-
+LINK TEST: http://34.84.229.144:8080
 _ Admin Accounnt: 
 * amiida
 * amiida2021 
